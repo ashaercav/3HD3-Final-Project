@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strong &amp; Supported: Body Image in Girls’ Sport</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Montserrat:wght@800&display=swap">
+<style>
+:root{
+  --bg:#FDF8EC; --ink:#141414; --muted:#4A4A4A; --surface:#FFFFFF; --link:#0B6E6A; --line:#EADFC4;
+  --yellow:#FFD95A; --yellow-soft:#FFF0B8; --pink:#F9C5CF; --salmon:#F4AC9C; --coral:#F78F8F; --coral-soft:#FDE4E4;
+  --mint:#A8D8CB; --mint-soft:#D8F0E7; --navy:#1B3F5F; --card:#FFF6DC;
+  color-scheme:light;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#16202C; --ink:#F6F1E4; --muted:#B9C3CF; --surface:#1F2D3D; --link:#7FD6C8; --line:#33465B;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16202C; --ink:#F6F1E4; --muted:#B9C3CF; --surface:#1F2D3D; --link:#7FD6C8; --line:#33465B;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+a{color:var(--link)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 6px var(--yellow)}
+h1,h2,h3{font-family:Montserrat,"Arial Black",Arial,sans-serif;font-weight:800;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,8vw,4.1rem);text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(1.4rem,4.4vw,2.1rem);text-transform:uppercase;text-align:center}
+h2::after{content:"";display:block;width:72px;height:6px;border-radius:3px;margin:12px auto 20px;background:linear-gradient(90deg,var(--yellow) 0 50%,var(--coral) 50%)}
+h3{font-size:1.05rem}
+p{margin:0 0 1em;max-width:68ch}
+.box,.pitfall,details,.swap,.callout,.tag{color:#141414;--muted:#4A4A4A;--link:#0B5F5B}
+header.hero{position:relative;overflow:hidden;text-align:center;padding:60px 0 56px;background:var(--bg)}
+header.hero::before{content:"";position:absolute;top:0;right:0;width:230px;height:170px;background:var(--pink);clip-path:polygon(100% 0,0 0,100% 100%)}
+header.hero::after{content:"";position:absolute;bottom:0;left:0;width:150px;height:120px;background:var(--yellow);clip-path:polygon(0 0,0 100%,100% 100%)}
+header.hero .wrap::before{content:"";position:absolute;top:-60px;right:-20px;width:120px;height:100px;background:var(--yellow);clip-path:polygon(100% 0,0 0,100% 100%)}
+header.hero p{font-size:1.2rem;max-width:54ch;margin:0 auto 1em}
+header.hero .tag{display:inline-block;background:var(--yellow);font-weight:700;padding:5px 14px;border-radius:999px;font-size:.95rem;margin-bottom:18px}
+.stripe{height:12px;background:linear-gradient(90deg,var(--yellow) 0 25%,var(--pink) 25% 50%,var(--coral) 50% 75%,var(--mint) 75%)}
+nav{background:var(--surface);border-bottom:3px solid var(--yellow);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);padding:6px 14px;border-radius:999px;font-weight:700;font-size:.95rem}
+nav a:hover{background:var(--yellow);color:#141414}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:10}
+section{padding:44px 0 8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.box.good{background:var(--yellow-soft);border:2px solid var(--yellow);border-top:10px solid var(--mint)}
+.box.bad{background:var(--coral-soft);border:2px solid var(--coral);border-top:10px solid var(--coral)}
+.box h3{margin-bottom:.4em}
+.box ul{margin:0;padding-left:1.1em}
+.box li{margin-bottom:.4em}
+.callout{background:var(--yellow);border-radius:18px;padding:20px 24px;font-weight:700;font-size:1.15rem;margin:8px 0 24px}
+.pitfall{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--coral-soft);border:2px solid var(--coral);border-left-width:10px;border-radius:18px;padding:16px 20px;margin-bottom:12px}
+.pitfall .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;font-size:1.5rem;line-height:1}
+.pitfall h3{margin-bottom:.25em}
+.pitfall p{margin:0}
+details{background:var(--yellow-soft);border:2px solid var(--yellow);border-radius:18px;margin-bottom:12px}
+summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.7rem;color:var(--navy);font-weight:800}
+details[open] summary::after{content:"–"}
+details .body{padding:0 20px 8px}
+.swap{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--yellow);border-radius:18px;overflow:hidden;margin-bottom:10px;background:#fff}
+.swap div{padding:14px 18px}
+.swap .no{background:var(--coral-soft);border-right:2px solid var(--yellow);text-decoration:line-through;text-decoration-color:#C0392B}
+.swap .yes{background:var(--mint-soft);font-weight:700}
+.swaphead{display:grid;grid-template-columns:1fr 1fr;padding:0 18px;font-weight:700;color:var(--muted);font-size:.95rem;margin-bottom:6px}
+.small{font-size:.95rem;color:var(--muted)}
+.n{font-size:.75em;color:inherit;font-weight:800;margin-left:1px;vertical-align:super;line-height:0}
+.refs{padding:0;list-style:none}
+.refs li{padding-left:2em;text-indent:-2em;margin-bottom:.9em;font-size:.98rem;max-width:72ch}
+.src{display:grid;gap:10px;margin-bottom:20px}
+.src .box{padding:14px 18px}
+.src .box p{margin:0}
+footer{margin-top:48px;padding:28px 0 44px;border-top:3px solid var(--mint);color:var(--muted);font-size:.95rem}
+@media (max-width:640px){.two{grid-template-columns:1fr}body{font-size:17px}.swap,.swaphead{grid-template-columns:1fr}.swap .no{border-right:0;border-bottom:2px solid var(--yellow)}.swaphead span:last-child{display:none}header.hero::before{width:150px;height:110px}header.hero .wrap::before{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">For coaches and athletic directors, grades 8–12</span>
+    <h1>Strong &amp; Supported</h1>
+    <p>Sport can help girls feel good in their bodies. It can also make them more self-conscious. The way a team talks, dresses and trains can tip it either way, and coaches are in the room for all of it.</p>
+  </div>
+</header>
+<div class="stripe"></div>
+<nav aria-label="Page sections"><div class="wrap">
+  <a href="#why">Why it matters</a><a href="#pitfalls">Pitfalls</a><a href="#strategies">Strategies</a><a href="#programs">What works</a><a href="#language">Language swaps</a><a href="#resources">Resources</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="why">
+  <h2>Sport cuts both ways</h2>
+  <p>This guide is about girls aged 13 to 17 in school and community sport in Ontario. Puberty starts around age 10 for the average girl, and through the teen years weight, shape and muscle keep changing. That happens just as girls compare themselves to peers and to media images. Girls who mature early may be especially vulnerable to wanting a thinner body.<sup class="n">5</sup></p>
+  <p>Girls often leave sport during adolescence, and body image is a key reason.<sup class="n">3</sup> In one study of young Brazilian track athletes aged 12 to 17, about one in four reported some body dissatisfaction.<sup class="n">2</sup></p>
+  <div class="two">
+    <div class="box good"><h3>What sport can offer</h3><ul><li>Pride in what the body can do</li><li>Stronger confidence in their own ability</li><li>Appreciation for their body</li><li>A team to belong to</li></ul></div>
+    <div class="box bad"><h3>What can get in the way</h3><ul><li>Pressure to look a certain way</li><li>Weight-focused team culture</li><li>Looks valued over skill</li><li>Girls leaving sport in the teen years</li></ul></div>
+  </div>
+  <p class="callout" style="margin-top:20px">Coaches are role models with real authority over the team, at a stage when girls are easily influenced.</p>
+  <p class="small">The role-model point comes from a Canadian study of strategies for girls’ sport.<sup class="n">3</sup> Small numbers in this guide point to the sources at the bottom.</p>
+  <p>Athletes often feel two pulls at once: be strong for the sport, and look the way society says girls should. College athletes described worrying about looking “too strong,” and some wanted to be thinner even though their sport rewards power.<sup class="n">1</sup> They may value their bodies for what they can do in sport but be self-critical outside it.<sup class="n">4</sup> Among young sprinters, wanting to look like models and actresses was more closely tied to body dissatisfaction than wanting to look like sport stars.<sup class="n">2</sup></p>
+</section>
+
+<section id="pitfalls">
+  <h2>Pitfalls to avoid</h2>
+  <p>Most of these are well meant. Check your own team for them.</p>
+  <div class="pitfall"><span class="ic" aria-hidden="true">⚖️</span><div><h3>Weigh-ins and weight talk</h3><p>Weight-focused routines put attention on numbers instead of skill, health and effort. College athletes said regular weigh-ins and food diaries made them think about their bodies constantly.<sup class="n">1</sup></p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">💬</span><div><h3>Comments about bodies</h3><p>In interviews with college athletes, coaches who pushed weight loss without guidance, or tied team spots to weight, left athletes feeling that being thin was the measure of a good athlete.<sup class="n">1</sup></p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">👕</span><div><h3>One-size uniforms</h3><p>Uniforms and sport clothing were one of four main themes in a Canadian study of ways to ease body image concerns in girls’ sport.<sup class="n">3</sup> Revealing or form-fitting kits can add to body shame.<sup class="n">2</sup><sup class="n">4</sup> Let girls have a say in what they wear where you can.</p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">🔇</span><div><h3>Staying silent</h3><p>Not talking about body image does not make it go away. Girls in the Canadian study felt stigma about raising it,<sup class="n">3</sup> and college athletes called it a taboo topic on their teams.<sup class="n">1</sup> Setting a clear, positive tone helps.</p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">🏅</span><div><h3>Team spots tied to weight</h3><p>Athletes said coaches placed them based on weight and body condition, not just ability, and some felt they had to be smaller to get opportunities. Explain how spots are decided, and base them on skill and effort.<sup class="n">1</sup></p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">🗣️</span><div><h3>Weight talk and teasing</h3><p>Negative talk about weight and bodies is linked to body dissatisfaction in teens. Weight-related teasing is linked to lower confidence in being active.<sup class="n">5</sup> Step in when you hear it, from athletes, parents or other adults.</p></div></div>
+  <div class="pitfall"><span class="ic" aria-hidden="true">📱</span><div><h3>Comparing to media ideals</h3><p>Girls compare themselves to images on screens and in magazines.<sup class="n">2</sup><sup class="n">5</sup> It helps to point out that the media body often does not match what their event or position actually needs.<sup class="n">2</sup></p></div></div>
+</section>
+
+<section id="strategies">
+  <h2>Strategies that help</h2>
+  <p>A Canadian study interviewed 71 girls, parents, coaches, referees and administrators in team sports and identified 35 practical strategies in four themes.<sup class="n">3</sup> Open each one for what it means for your team.</p>
+
+  <details>
+    <summary>Remove body image stigma</summary>
+    <div class="body">
+      <p>Girls in the study felt there was stigma around talking about body image concerns or asking for help. Making support easier to find and easier to ask for was a key fix.</p>
+      <p class="small">Ideas to try: tell the team where support is available, offer casual and confidential ways to talk, and link up with a school or community health contact.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Rethink uniforms and sport clothing</summary>
+    <div class="body">
+      <p>One style for every body can create self-consciousness, and girls’ bodies change quickly across a season. Some athletes in the study wore leggings under shorts to feel comfortable.</p>
+      <p class="small">Ideas to try: offer options and sizes when you order kits, ask athletes what they would be comfortable in, and relax rules like tucked-in shirts where you can.</p>
+    </div>
+  </details>
+  <details>
+    <summary>From top to bottom, everyone has a role</summary>
+    <div class="body">
+      <p>Culture is set by more than the head coach. In the study, referees, coaches, parents, administrators and athletes all described a part in keeping the environment safe and positive, including clear rules about comments on bodies.</p>
+      <p class="small">Ideas to try: share expectations with parents and officials at the start of the season, and bring assistant coaches into the same plan.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Body-positive role models</summary>
+    <div class="body">
+      <p>Girls pay attention to how adults talk about their own bodies and to the athletes they see celebrated. Participants wanted the focus on what bodies let girls do, and on athletes of many shapes who succeed.<sup class="n">3</sup></p>
+      <p class="small">Ideas to try: talk about what your own body lets you do, and highlight athletes for their skill and effort.</p>
+    </div>
+  </details>
+  <p class="small">The “Ideas to try” lines are practical suggestions for this guide, not findings quoted from the study.</p>
+</section>
+
+<section id="programs">
+  <h2>What the research says works</h2>
+  <p>There is no single fix. These ideas come up across the studies.</p>
+  <div class="two">
+    <div class="box good"><h3>Change what you say and do</h3><ul><li>Athletes and other adults describe coaches as highly influential, so start with your own language.<sup class="n">1</sup><sup class="n">3</sup></li><li>Explain how team spots are decided, and tie them to skill, not weight.<sup class="n">1</sup></li><li>Avoid unrealistic weight goals, critical weight comments and weigh-ins.<sup class="n">5</sup></li></ul></div>
+    <div class="box good"><h3>Teach, don’t just tell</h3><ul><li>School programs worked best when they ran over several sessions with 12 to 13 year olds, building media literacy, self-esteem and peer support.<sup class="n">5</sup></li><li>Teach girls to question appearance ideals and treat themselves kindly.<sup class="n">4</sup></li><li>Show athletes how the media ideal differs from what their sport needs.<sup class="n">2</sup></li></ul></div>
+  </div>
+  <h3 style="margin-top:24px">One program, tested with college athletes</h3>
+  <p>Bodies in Motion is a five-session program built on questioning appearance ideals and self-kindness. In a study of 97 college athletes, those who took part scored lower on thin-ideal internalization than a comparison group. Body appreciation and shape and weight concerns trended better, but not conclusively. Pressure from the sport environment did not change, and the authors say lowering it likely takes change in the people and places it comes from, including coaches. Athletic department staff delivered the program, not only clinicians.<sup class="n">4</sup> It was tested with older athletes, so treat it as an idea, not proof for 13 to 17 year olds.</p>
+  <p>A word of caution: in one study, two body image education posters made some girls more focused on comparison. Pilot-test any handout with girls before using it, and note that fewer than one in five school programs had lasting effects.<sup class="n">5</sup></p>
+  <div class="box bad"><h3>Know the warning signs</h3><p>Body dissatisfaction is the strongest predictor of disordered eating in teens.<sup class="n">5</sup> Watch for:</p><ul><li>skipping meals or restricting food</li><li>exercise driven by guilt or rigid rules, beyond team practice</li><li>pulling away from teammates or wanting to quit</li><li>constant negative talk about her body</li></ul><p class="small">Do not diagnose. Talk privately and kindly, involve a parent or guardian, and encourage a visit to a doctor or other health professional.</p></div>
+</section>
+
+<section id="language">
+  <h2>Small language swaps</h2>
+  <p>Shift the focus from how bodies look to what they do.</p>
+  <div class="swaphead"><span>Instead of</span><span>Try</span></div>
+  <div class="swap"><div class="no">“Looking lean out there.”</div><div class="yes">“Your sprint speed has really improved.”</div></div>
+  <div class="swap"><div class="no">“Watch what you eat before the tournament.”</div><div class="yes">“Eat and drink well so you have energy to play.”</div></div>
+  <div class="swap"><div class="no">“You’d be faster if you lost a few pounds.”</div><div class="yes">“Let’s work on your first step off the line.”</div></div>
+  <div class="swap"><div class="no">“Great shape, ladies!”</div><div class="yes">“Great effort, everyone. That was a strong team shift.”</div></div>
+  <div class="swap"><div class="no">“You’d make the lineup if you were smaller.”</div><div class="yes">“Here is what I’m looking for to earn that spot: speed off the line and good communication.”</div></div>
+</section>
+
+<section id="resources">
+  <h2>Resources for coaches</h2>
+  <p>Places to keep learning, grouped by what you need. These are the organizations’ own sites. Programs and phone lines change, so check details with the organization before you rely on them.</p>
+  <div class="box good" style="margin-bottom:16px"><h3>Canadian youth sport and body confidence</h3><ul>
+    <li><a href="https://womenandsport.ca" rel="noopener">Canadian Women &amp; Sport</a> — national non-profit for girls and women in sport. Its <a href="https://womenandsport.ca/rally-2024" rel="noopener">Rally Report 2024</a> includes action guides for coaches on body confidence.</li>
+    <li><a href="https://bodyconfidentsport.com" rel="noopener">Body Confident Sport</a> — a free coaching program for coaches of girls 11 to 17, built by Nike and Dove with the Centre for Appearance Research and the Tucker Center. Canadian Women &amp; Sport shares it with Canadian coaches.</li>
+    <li><a href="https://cces.ca/bodysense" rel="noopener">Body Sense (Canadian Centre for Ethics in Sport)</a> — a course that Canadian Women &amp; Sport recommends for athletes of adolescent age.</li>
+    <li><a href="https://sportforlife.ca" rel="noopener">Sport for Life</a> — long-term development frameworks on what athletes should be doing at each age and stage, including through the adolescent growth spurt.</li>
+  </ul></div>
+  <div class="box" style="margin-bottom:16px"><h3>Coach education and safe sport</h3><ul>
+    <li><a href="https://www.coach.ca" rel="noopener">Coaching Association of Canada</a> — runs the National Coaching Certification Program. Its Safe Sport Training is free, about 90 minutes, and open to anyone. It also has a Mental Health and Sport Resource Hub.</li>
+    <li><a href="https://www.coachesontario.ca" rel="noopener">Coaches Association of Ontario</a> — Ontario workshops, courses, events and mentorship programs for coaches.</li>
+    <li><a href="https://www.ofsaa.on.ca" rel="noopener">Ontario Federation of School Athletic Associations (OFSAA)</a> — school sport in Ontario, including the Coaching in Ontario Schools program and healthy active living resources.</li>
+  </ul></div>
+  <div class="box bad"><h3>Disordered eating and athlete health support</h3><ul>
+    <li><a href="https://nedic.ca" rel="noopener">NEDIC (National Eating Disorder Information Centre)</a> — free, confidential helpline and live chat for anyone in Canada affected by eating disorders. Toll-free 1-866-633-4220. Check the site for helpline hours.</li>
+    
+    <li><a href="https://bodybrave.ca" rel="noopener">Body Brave</a> — a Hamilton-based charity offering support for eating disorders, disordered eating and body image concerns, including virtual services. Ask them who they currently serve before referring a teen.</li>
+    <li><a href="https://sirc.ca/blogue/relative-energy-deficiency-in-sport/" rel="noopener">SIRC article on RED-S</a> — plain-language overview of relative energy deficiency in sport (under-fuelling) and its health effects.</li>
+    <li><a href="https://coach.ca/sites/default/files/documents/2026-06/july-2026-english---final.pdf" rel="noopener">Coaching Association of Canada article on RED-S</a> — how coaches can recognize and respond to it. Coaches are not expected to diagnose.</li>
+  </ul>
+  <p class="small" style="margin-top:12px">In an emergency, call 911. Rather than diagnosing, talk privately and kindly, involve a parent or guardian, and encourage a visit to a doctor.</p></div>
+  <div class="box" style="margin-top:16px"><h3>Ontario youth mental health supports (ages 13–17)</h3><ul>
+    <li><a href="https://kidshelpphone.ca" rel="noopener">Kids Help Phone</a> — free, confidential support 24/7 by phone, text or online for young people across Canada. Call 1-800-668-6868 or text CONNECT to 686868.</li>
+    <li><a href="https://onestoptalk.ca" rel="noopener">One Stop Talk</a> — free virtual single-session counselling with a registered therapist for Ontario children and youth aged 0 to 17. No referral needed. Call 1-855-416-8255 or use the website, and check the site for hours.</li>
+    <li><a href="https://youthhubs.ca" rel="noopener">Youth Wellness Hubs Ontario</a> — free, walk-in services for youth aged 12 to 25, including mental health, substance use, primary care and peer support. Locations and services vary, so check what is available near you.</li>
+    <li><a href="https://smho-smso.ca" rel="noopener">School Mental Health Ontario</a> — Ontario-made mental health resources for students, families and school staff, plus a tool for finding community mental health services.</li>
+    <li><a href="https://988.ca" rel="noopener">9-8-8 Suicide Crisis Helpline</a> — call or text 9-8-8, free, 24/7, in English and French, for anyone thinking about suicide or worried about someone else.</li>
+  </ul></div>
+</section>
+
+<section id="sources">
+  <h2>What the research says</h2>
+  <p>This guide draws on five research articles. Most involve college athletes or athletes outside Canada, so treat them as strong clues, not proof for every Ontario team. Numbers in the text match the list below.</p>
+  <div class="src">
+    <div class="box"><p><strong>3. Koulanova et al. (2021).</strong> Interviews with 71 girls, parents, coaches, referees and administrators in Canadian team sports produced 35 strategies in four themes.</p></div>
+    <div class="box"><p><strong>1. Beckner &amp; Record (2016).</strong> Interviews with 28 US college athletes on how coach communication shaped their body image and health choices. The authors say it can’t be generalized beyond that group.</p></div>
+    <div class="box"><p><strong>4. Voelker et al. (2019).</strong> Tested the five-session Bodies in Motion program with 97 US college athletes. Thin-ideal internalization dropped compared with a wait-list group.</p></div>
+    <div class="box"><p><strong>2. De Sousa Fortes et al. (2015).</strong> Questionnaires from 83 Brazilian track athletes aged 12 to 17 linked body dissatisfaction to wanting a media-ideal body. It shows links, not cause.</p></div>
+    <div class="box"><p><strong>5. Voelker, Reel &amp; Greenleaf (2015).</strong> Review of how puberty, peers, media and weight talk shape adolescent body image, and what that means for programs.</p></div>
+    
+  </div>
+
+  <h3>References</h3>
+  <ul class="refs">
+    <li>1. Beckner, B. N., &amp; Record, R. A. (2016). Navigating the thin-ideal in an athletic world: Influence of coach communication on female athletes’ body image and health choices. <em>Health Communication, 31</em>(3), 364–373. <a href="https://doi.org/10.1080/10410236.2014.957998">https://doi.org/10.1080/10410236.2014.957998</a></li>
+    
+    <li>2. De Sousa Fortes, L., Ferreira, M. E. C., Filgueiras, J. F., Neves, C. M., Paes, S. T., &amp; De Sousa Almeida, S. (2015). Relationship between body image and overall and athletic internalization in young track and field female athletes. <em>Revista Brasileira de Cineantropometria &amp; Desempenho Humano, 17</em>(4), 428–437. <a href="https://doi.org/10.5007/1980-0037.2015v17n4p428">https://doi.org/10.5007/1980-0037.2015v17n4p428</a></li>
+    <li>3. Koulanova, A., Sabiston, C. M., Pila, E., Brunet, J., Sylvester, B., Sandmeyer-Graves, A., &amp; Maginn, D. (2021). Ideas for action: Exploring strategies to address body image concerns for adolescent girls involved in sport. <em>Psychology of Sport and Exercise, 56</em>, Article 102017. <a href="https://doi.org/10.1016/j.psychsport.2021.102017">https://doi.org/10.1016/j.psychsport.2021.102017</a></li>
+    <li>4. Voelker, D. K., Petrie, T. A., Huang, Q., &amp; Chandran, A. (2019). Bodies in Motion: An empirical evaluation of a program to support positive body image in female collegiate athletes. <em>Body Image, 28</em>, 149–158. <a href="https://doi.org/10.1016/j.bodyim.2019.01.008">https://doi.org/10.1016/j.bodyim.2019.01.008</a></li>
+    <li>5. Voelker, D. K., Reel, J. J., &amp; Greenleaf, C. (2015). Weight status and body image perceptions in adolescents: Current perspectives. <em>Adolescent Health, Medicine and Therapeutics, 6</em>, 149–158. <a href="https://doi.org/10.2147/AHMT.S68344">https://doi.org/10.2147/AHMT.S68344</a></li>
+  </ul>
+</section>
+
+</main>
+<footer><div class="wrap">Created for Anthrop 3HD3 at McMaster University. This guide is general education for coaches and is not medical advice. If you are worried about an athlete’s eating or health, involve a parent or guardian and a health professional.</div></footer>
+</body>
+</html>
